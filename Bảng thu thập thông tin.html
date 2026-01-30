@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {border: 1px solid black;}
+        </style>
+    </head>
+    <body>
+        <h1>Đăng kí đi ngoại khóa</h1>
+        <form>
+            <label for="HoVaTen">Họ và tên:</label><br>
+            <input type="text" id="HoVaTen" name="HoVaTen:"><br>
+            <label for="CCCD">CCCD:</label><br>
+            <input type="text" id="CCCD" name="CCCD"><br>
+            <label for="date">Ngày sinh:</label><br>
+            <input type="date" id="date" name="date"><br>
+            <span>Giới tính:</span>
+            <input type="radio" id="Male" name="gender" value="Male">
+            <label for="Male">Nam</label>
+            <input type="radio" id="Female" name="gender" value="Female">
+            <label for="Female">Nữ</label><br>
+            <span>Món ăn:</span><br>
+            <input type="checkbox" id="Fish" name="Food" value="Cá">
+            <label for="Fish">Cá</label>
+            <input type="checkbox" id="Pork" name="Food" value="Thịt heo">
+            <label for="Pork">Thịt heo</label>
+            <input type="checkbox" id="Beef" name="Food" value="Thịt bò">
+            <label for="Beef">Thịt bò</label>
+            <input type="checkbox" id="Bún chả ngon" name="Food" value="Bún chả">
+            <label for="Bún chả ngon">Bún chả</label><br>
+            <label for="Place">Địa điểm</label>
+            <select name="Place" id="Place">
+                <option value="Hà Nội">Hà Nội</option>
+                <option value="Ninh Bình">Ninh Bình</option>
+                <option value="Trung Quốc">Trung Quốc</option>
+                <option value="Nhật">Nhật Bản</option>
+            </select><br>
+            <input type="submit" value="Gửi thông tin">
+        </form>
+    </body>
+</html>
